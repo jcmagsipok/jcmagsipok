@@ -129,20 +129,52 @@ Based on $2,500/month expenses and no near-term goals:
 - **Dollar-cost average** the ~$270K in over ~6–12 months (roughly $22K–$45K/month). Historically, investing a lump sum *immediately* wins more often than averaging in — but averaging in makes it far more likely you'll actually follow through and stay the course. That behavioral reliability is worth more than the small expected-return edge.
 - **Park the not-yet-invested portion in SGOV/USFR** (or your HYSA) while it waits, so it still earns ~3.5–4% instead of sitting idle. This is exactly what the ultra-short Treasury ETFs are for.
 
-Even a conservative version — say a 60/40 split of the surplus between a total-market index fund and short Treasuries — would dramatically out-earn leaving it all in the HYSA, while keeping volatility modest. The right equity share depends on your risk tolerance (question below).
-
-**Also worth checking:** if you have a 401(k) with a **mega-backdoor Roth** option or an HSA you're investing (not just holding as cash), those can absorb more tax-advantaged dollars before you reach for the taxable account.
+See **Step 6** for a concrete lineup matched to your mid-level risk tolerance and 32% bracket.
 
 ---
 
-## Still worth confirming
+## Step 6 — Your concrete portfolio (32% bracket, mid-level risk)
 
-The two big inputs (expenses, goals) are now locked in. A few things would still sharpen the edges:
+You confirmed: **just over the 24% bracket → 32% marginal federal**, **mid-level risk (steady growth, some risk OK)**, and **HSA already invested**. That last one is great — it means every tax-advantaged dollar you have is already working. Two things follow.
 
-1. **Federal marginal tax bracket** → sharpens the after-tax comparisons and the case for tax-efficient funds.
-2. **Risk tolerance / how you reacted in past market drops** → shapes the equity vs. short-Treasury split of the ~$270K surplus.
-3. **Is your HSA invested or sitting in cash?** → a commonly missed source of tax-free growth.
-4. **Any mega-backdoor Roth option in your 401(k)?** → could soak up more tax-advantaged dollars before the taxable account.
+### Insight #1 — At your bracket, munis beat Treasuries in the taxable account
+
+Because the surplus goes into a *taxable* brokerage, the tax on the bond sleeve matters. Your marginal rate on taxable interest is **~35.8%** (32% federal + 3.8% NIIT — your income is over the $200K/$250K NIIT threshold). Compare the bond options on an after-tax basis:
+
+| Bond option | Headline yield | After-tax yield (35.8%) | Tax-equivalent yield |
+|---|---|---|---|
+| Treasury / Treasury ETF | ~4.2% | ~2.70% (taxable) | 4.2% |
+| **Municipal bond ETF (VTEB)** | ~3.38% | **~3.38% (fed tax-free)** | **~5.27%** |
+
+Muni interest is **exempt from federal tax and from NIIT**, so at 32%+ a ~3.4% muni beats a ~4.2% Treasury after tax by a wide margin. **Use municipal bonds — not Treasuries — for the bond sleeve you hold in taxable.** (Treasury ETFs like SGOV are still fine for the short-term *parking* of cash mid-deployment; the muni edge is about the long-term bond holding.)
+
+### Insight #2 — Deploy the low-volatility pieces now, dollar-cost-average only the stocks
+
+Bonds and cash barely move day to day, so there's little timing risk — put them in place immediately. Only the equity sleeve has meaningful "what if I buy at the top" risk, so that's the only part worth averaging in.
+
+### The lineup — ~$300K, 70/30 growth-tilted moderate
+
+*70/30 stocks/bonds fits "steady growth but could take some risk" over a 20+ year horizon. Dial to 60/40 if you want a smoother ride, or 80/20 if you're comfortable with bigger swings.*
+
+| Sleeve | Target | Amount | Example holding | Deploy |
+|---|---|---|---|---|
+| Emergency | — | ~$30K | HYSA (keep it liquid) | Already done |
+| US equities | ~49% | ~$132K | Total US market (VTI / ITOT) | DCA over ~9 mo |
+| Intl equities | ~21% | ~$57K | Total international (VXUS / IXUS) | DCA over ~9 mo |
+| Municipal bonds | ~30% | ~$81K | Tax-exempt bond ETF (VTEB) | Now (low volatility) |
+
+*(Equity split is ~70% US / 30% international — a common global tilt. Prefer one fund? A total-world ETF like VT does the same job in a single ticker.)*
+
+### A month-by-month plan
+
+- **Now:** confirm $30K stays in the HYSA. Move the ~$81K bond sleeve into **VTEB** (or ease in over 2–3 months if lumping in makes you uneasy). Move the ~$189K equity money into **SGOV / a muni money-market fund** as a staging area so it earns ~3–3.5% while it waits.
+- **Months 1–9:** invest ~$21K/month into equities — roughly **$14.7K VTI + $6.3K VXUS** each month — drawn from the staging cash. Automate it so it happens regardless of headlines.
+- **By month ~9:** fully invested at your 70/30 target. From then on, revisit once a year to rebalance back to target.
+
+### Two tax bonuses at your bracket
+
+- **Tax-loss harvesting:** in a taxable account, if an equity fund dips below what you paid during the DCA window, you can sell and swap to a similar-but-not-identical fund to bank a capital loss that offsets other income (up to $3K/yr against ordinary income, rest carries forward). At 32% that's real money.
+- **Qualified dividends & long-term gains** from VTI/VXUS are taxed at ~15% + 3.8% NIIT = **18.8%**, roughly half your ordinary-income rate — another reason equities belong in taxable and the tax-free munis handle the bond side.
 
 ---
 
@@ -150,8 +182,8 @@ The two big inputs (expenses, goals) are now locked in. A few things would still
 
 - **Yes — decisively.** With $2,500/month expenses and no near-term goals, keep ~$30K as a 12-month emergency fund. The other **~$270K (≈90%) is long-term surplus** that's losing ground to inflation and taxes in a savings account.
 - **The 3.9% CD is only marginally attractive** — top HYSAs currently out-yield it. Use a CD only to deliberately lock a rate you expect to fall, and only for money you won't need.
-- **Treasury ETFs (SGOV, USFR, VGSH) are a great fit** for the safe buckets — especially to get government backing on the portion of your cash that exceeds the $250K FDIC limit at one bank. But in Texas the after-tax edge over a HYSA is small, so treat them as a **safety/scale** tool, not a yield upgrade.
-- **The real return upgrade** comes from moving the genuine long-term surplus into a low-cost diversified index fund in a taxable brokerage, deployed gradually.
+- **Treasury ETFs (SGOV, USFR)** are the right tool for *parking* cash mid-deployment — but for the long-term bond sleeve in your taxable account, **municipal bonds (VTEB) win at your 32% bracket**, yielding ~3.4% federally tax-free vs a Treasury's ~2.7% after tax.
+- **The real return upgrade** comes from moving the ~$270K surplus into a **70/30 stock/bond mix** (total US + international equities, plus a muni bond ETF) in a taxable brokerage — deploying the bonds now and dollar-cost-averaging the equities over ~9 months. See Step 6 for the concrete lineup.
 
 ---
 
@@ -163,3 +195,5 @@ This is general educational information, not personalized investment, tax, or fi
 - Treasury yield curve: [Daily Treasury Par Yield Curve Rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026), [ETF Trends Treasury Snapshot](https://www.etftrends.com/fixed-income-content-hub/treasury-yields-snapshot-july-10-2026/)
 - HYSA rates: [NerdWallet Best HYSA July 2026](https://www.nerdwallet.com/banking/best/high-yield-online-savings-accounts), [Yahoo Finance Best HYSA July 2026](https://finance.yahoo.com/personal-finance/banking/article/10-best-high-yield-savings-accounts-for-july-2026-earn-up-to-410-apy-171334072.html)
 - Treasury ETF yields: [iShares SGOV](https://www.ishares.com/us/products/314116/ishares-0-3-month-treasury-bond-etf), [SGOV vs USFR comparison](https://summitward.com/learn/sgov-vs-usfr)
+- Municipal bond ETF yields: [Vanguard VTEB](https://advisors.vanguard.com/investments/products/vteb/vanguard-tax-exempt-bond-etf), [iShares MUB](https://www.ishares.com/us/products/239766/ishares-national-amtfree-muni-bond-etf)
+- Tax brackets & NIIT: [Tax Foundation 2026 Brackets](https://taxfoundation.org/data/all/federal/2026-tax-brackets/), [Form 8960 NIIT 2026 thresholds](https://www.taxesforexpats.com/articles/investments/form-8960.html)
