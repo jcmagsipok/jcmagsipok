@@ -7,6 +7,8 @@
 | Item | Detail |
 |---|---|
 | Cash in HYSA | ~$300,000 |
+| Monthly essential expenses | ~$2,500 |
+| Near-term goals (0–3 yr) | None |
 | Available 12-mo CD | 3.9% APR |
 | Retirement/health | Maxing 401(k), IRA, and HSA |
 | Debt | None |
@@ -16,7 +18,7 @@ You're doing the hard parts right: no debt, all three tax-advantaged buckets max
 
 ## Bottom line up front
 
-**Almost certainly yes, you have more in cash than you need to.** A $300K all-cash position typically covers *many years* of expenses. Unless a large chunk is earmarked for a specific near-term goal (house down payment, business, etc.), the surplus is being quietly eroded by inflation and taxed at your highest marginal rate every year.
+**Yes — decisively, and by a lot.** At ~$2,500/month with no near-term goals, even a generous 12-month emergency fund is only **$30K**. That leaves roughly **$270K — about 90% of your cash — sitting idle as long-term surplus**, quietly eroded by inflation and taxed at your highest marginal rate every year. This isn't a marginal tune-up; it's the single biggest lever in your financial picture right now.
 
 The fix isn't "dump it into stocks." It's to **split the cash into purpose-based buckets** and match each bucket to the right instrument. Short-term Treasuries and Treasury ETFs are an excellent tool for the near-term buckets; a low-cost total-market index fund in a taxable brokerage is the tool for the true long-term surplus.
 
@@ -27,23 +29,23 @@ The fix isn't "dump it into stocks." It's to **split the cash into purpose-based
 There's no single right number, but a useful framework is three buckets:
 
 **Bucket A — Emergency fund (stays in cash, always).**
-Rule of thumb is 3–6 months of essential expenses, or 6–12 months if your income is variable/commission-based or you want extra cushion.
+Rule of thumb is 3–6 months of essential expenses, or 6–12 months for extra cushion. At **$2,500/month**:
 
-| Monthly essential expenses | 6 months | 12 months |
-|---|---|---|
-| $4,000 | $24,000 | $48,000 |
-| $6,000 | $36,000 | $72,000 |
-| $8,000 | $48,000 | $96,000 |
+| Coverage | Amount |
+|---|---|
+| 6 months | $15,000 |
+| 12 months | $30,000 |
+| 18 months (extra-conservative) | $45,000 |
 
-Even at the conservative end, that's roughly **$50K–$100K**, not $300K.
+Even the extra-conservative end is **$45K**. I'd suggest **$30K (12 months)** given your low, predictable expenses — comfortable without being wasteful.
 
 **Bucket B — Earmarked near-term goals (0–3 years).**
-Anything with a known future purpose — a home down payment, a car, a wedding, a sabbatical. This money also stays safe (cash / T-bills / CDs / short Treasury ETFs) because you can't afford market risk on a 1–2 year horizon. Size this to your actual plans.
+You have none, so **Bucket B = $0**. (If that changes — a home down payment, a big purchase — carve it out here into cash / T-bills / short Treasury ETFs, since you can't take market risk on a 1–2 year horizon.)
 
 **Bucket C — Long-term surplus (3+ years, no assigned job).**
-Whatever is left after A and B. This is the money that's currently *underperforming*. It has a long runway, so it can tolerate market volatility in exchange for materially higher expected returns.
+Whatever is left after A and B — for you, **~$270K**. This is the money that's currently *underperforming*. It has a long runway, so it can tolerate market volatility in exchange for materially higher expected returns.
 
-> If Buckets A + B come to, say, $120K, then roughly **$180K is "lazy" cash** that could be repositioned. Your exact split depends on your monthly expenses and goals — that's the one input only you can supply.
+> With A = $30K and B = $0, roughly **$270K is "lazy" cash** — about 90% of your position. That's the headline finding: the vast majority of your savings has no near-term job and shouldn't be in a savings account.
 
 ---
 
@@ -52,7 +54,7 @@ Whatever is left after A and B. This is the money that's currently *underperform
 Three separate drags:
 
 1. **Inflation.** Even at ~2–3% inflation, cash loses purchasing power every year. A 4% HYSA that's taxed down to ~2.6% net barely keeps pace.
-2. **Opportunity cost.** Over long horizons, a diversified equity index has historically returned far more than cash. On $180K of surplus over 20 years, the gap between ~4% cash and ~7% diversified growth compounds into a *large* six-figure difference.
+2. **Opportunity cost.** Over long horizons, a diversified equity index has historically returned far more than cash. On **your ~$270K surplus over 20 years**, ~4% cash grows to roughly **$590K**, while ~7% diversified growth grows to roughly **$1.04M** — a gap of about **$450K**, and it widens every year you wait. (Illustrative, pre-tax, not guaranteed.)
 3. **Tax inefficiency.** HYSA and CD interest is taxed as **ordinary income** at your top marginal federal rate — every year, whether you spend it or not. In a taxable brokerage, long-term capital gains and qualified dividends are taxed at lower rates, and unrealized gains aren't taxed at all until you sell.
 
 ---
@@ -112,35 +114,41 @@ With the 2-year Treasury near **4.21%**, this tier actually yields *more* than t
 
 ---
 
-## Step 5 — An illustrative repositioning
+## Step 5 — Your repositioning, with real numbers
 
-*Numbers are for illustration — plug in your real emergency-fund and goal figures.*
+Based on $2,500/month expenses and no near-term goals:
 
-| Bucket | Amount (example) | Where |
+| Bucket | Amount | Where |
 |---|---|---|
-| A — Emergency (6–12 mo) | $60K–$100K | Top HYSA (spread under FDIC limits) + a slug of SGOV/USFR |
-| B — Near-term goals (0–3 yr) | Your goal-specific amount | SGOV/USFR (0–1 yr) → VGSH/SHY (1–3 yr); ladder the 3.9% CD in here if you want to lock a rate |
-| C — Long-term surplus (3+ yr) | The remainder (~$150K+?) | Low-cost diversified index fund in a **taxable brokerage** (e.g., a total US or total-world market fund), invested gradually |
+| A — Emergency (12 mo) | **~$30K** | Top HYSA (keeping under the $250K FDIC limit is trivial at this size) |
+| B — Near-term goals | **$0** | n/a — none |
+| C — Long-term surplus (3+ yr) | **~$270K** | Low-cost diversified index fund (e.g., a total US or total-world market fund) in a **taxable brokerage**, deployed gradually |
 
-**On deploying Bucket C:** to reduce the "what if I invest right before a drop" worry, move surplus into the market over several months (dollar-cost averaging) rather than all at once. It's a behavioral tool, not a return-maximizer — historically, investing a lump sum immediately wins more often, but averaging in helps you actually follow through.
+**How to deploy the ~$270K without whiplash.** The one real risk here is behavioral — investing $270K the day before a market dip feels awful. Two ways to handle it:
+
+- **Dollar-cost average** the ~$270K in over ~6–12 months (roughly $22K–$45K/month). Historically, investing a lump sum *immediately* wins more often than averaging in — but averaging in makes it far more likely you'll actually follow through and stay the course. That behavioral reliability is worth more than the small expected-return edge.
+- **Park the not-yet-invested portion in SGOV/USFR** (or your HYSA) while it waits, so it still earns ~3.5–4% instead of sitting idle. This is exactly what the ultra-short Treasury ETFs are for.
+
+Even a conservative version — say a 60/40 split of the surplus between a total-market index fund and short Treasuries — would dramatically out-earn leaving it all in the HYSA, while keeping volatility modest. The right equity share depends on your risk tolerance (question below).
 
 **Also worth checking:** if you have a 401(k) with a **mega-backdoor Roth** option or an HSA you're investing (not just holding as cash), those can absorb more tax-advantaged dollars before you reach for the taxable account.
 
 ---
 
-## What I'd need to know to tighten this up
+## Still worth confirming
 
-1. **Monthly essential expenses** → sets the emergency-fund floor (the single biggest unknown here).
-2. **Any earmarked goals in the next 0–3 years?** (down payment, big purchase) → sizes Bucket B.
-3. **Federal marginal tax bracket** → sharpens the after-tax comparisons.
-4. **Risk tolerance / how you reacted in past market drops** → shapes the Bucket C equity share.
-5. **Is your HSA invested or sitting in cash?** → a commonly missed source of tax-free growth.
+The two big inputs (expenses, goals) are now locked in. A few things would still sharpen the edges:
+
+1. **Federal marginal tax bracket** → sharpens the after-tax comparisons and the case for tax-efficient funds.
+2. **Risk tolerance / how you reacted in past market drops** → shapes the equity vs. short-Treasury split of the ~$270K surplus.
+3. **Is your HSA invested or sitting in cash?** → a commonly missed source of tax-free growth.
+4. **Any mega-backdoor Roth option in your 401(k)?** → could soak up more tax-advantaged dollars before the taxable account.
 
 ---
 
 ## Summary
 
-- **Yes — $300K is very likely more cash than you need.** Keep an emergency fund plus any near-term earmarked money; the rest is a long-term surplus that's losing ground to inflation and taxes.
+- **Yes — decisively.** With $2,500/month expenses and no near-term goals, keep ~$30K as a 12-month emergency fund. The other **~$270K (≈90%) is long-term surplus** that's losing ground to inflation and taxes in a savings account.
 - **The 3.9% CD is only marginally attractive** — top HYSAs currently out-yield it. Use a CD only to deliberately lock a rate you expect to fall, and only for money you won't need.
 - **Treasury ETFs (SGOV, USFR, VGSH) are a great fit** for the safe buckets — especially to get government backing on the portion of your cash that exceeds the $250K FDIC limit at one bank. But in Texas the after-tax edge over a HYSA is small, so treat them as a **safety/scale** tool, not a yield upgrade.
 - **The real return upgrade** comes from moving the genuine long-term surplus into a low-cost diversified index fund in a taxable brokerage, deployed gradually.
